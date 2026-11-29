@@ -1,0 +1,5 @@
+# ponytail: publish only the page + web loops; originals are GBs, CV has third-party contacts
+media/*
+!media/web/
+referencias/
+CLAUDE.md

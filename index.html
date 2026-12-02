@@ -88,8 +88,6 @@ p{max-width:62ch}
 .statement{font-family:var(--body);font-weight:500;font-size:clamp(1.5rem,2.8vw,2.3rem);line-height:1.15;letter-spacing:-.018em;max-width:20ch;margin-bottom:20px}
 .hero .intro{color:var(--muted);max-width:52ch;margin-bottom:32px}
 .ctas{display:flex;flex-wrap:wrap;gap:12px}
-.creds{margin-top:36px;font-size:.95rem;color:var(--muted);max-width:56ch}
-.creds strong{color:var(--text);font-weight:500}
 /* hero media: reserved spot where the Blender object will float */
 .hero-media{grid-column:9/13;grid-row:1;align-self:center;position:relative}
 .hero-media .clip{aspect-ratio:9/16;max-height:76svh;margin-left:auto;border-radius:28px}
@@ -115,7 +113,6 @@ p{max-width:62ch}
 /* services: sticky heading + list */
 .svc-head{grid-column:1/6}
 .svc-head > div{position:sticky;top:120px}
-.svc-head p{margin-top:24px;color:var(--muted)}
 .svc-list{grid-column:7/13;list-style:none}
 .svc-list li{padding:30px 0;border-top:1px solid var(--line)}
 .svc-list li:last-child{border-bottom:1px solid var(--line)}
@@ -125,7 +122,6 @@ p{max-width:62ch}
 /* work chapters */
 .work-intro{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;align-items:end}
 .work-intro h2{grid-column:1/8}
-.work-intro p{grid-column:8/13;color:var(--muted)}
 .chapter{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;align-items:center;margin-top:clamp(88px,12vw,160px)}
 .chapter .media,.chapter .panel{grid-row:1}
 .chapter figure{position:relative}
@@ -194,7 +190,7 @@ footer{padding:40px 0 56px;color:var(--muted);font-size:.88rem}
 @media (prefers-reduced-motion:no-preference){
   .hero h1 .ln span{animation:rise .9s cubic-bezier(.2,.7,.1,1) both}
   .hero h1 .ln:last-child span{animation-delay:.12s}
-  .hero .statement,.hero .intro,.hero .ctas,.hero .creds{animation:fade .8s ease .45s both}
+  .hero .statement,.hero .intro,.hero .ctas{animation:fade .8s ease .45s both}
   .hero-media{animation:fade 1.1s ease .25s both}
   @keyframes rise{from{transform:translateY(105%)}}
   @keyframes fade{from{opacity:0;transform:translateY(12px)}}
@@ -211,7 +207,7 @@ footer{padding:40px 0 56px;color:var(--muted);font-size:.88rem}
   .hero-media{width:min(78%,340px);margin-left:auto;margin-top:16px}
   .hero-media figcaption{left:-18%}
   .cue{display:none}
-  .svc-head,.svc-list,.work-intro h2,.work-intro p,.about-text,.about-facts{grid-column:1/-1}
+  .svc-head,.svc-list,.work-intro h2,.about-text,.about-facts{grid-column:1/-1}
   .svc-head > div{position:static}
   .svc-list{margin-top:40px}
   .chapter .media,.chapter .panel{grid-column:1/-1!important;grid-row:auto}
@@ -261,12 +257,11 @@ footer{padding:40px 0 56px;color:var(--muted);font-size:.88rem}
     <div class="hero-text">
       <h1><span class="ln"><span>Íkiam</span></span><span class="ln"><span>Zurita</span></span></h1>
       <p class="statement"><span class="es">Experiencias que se viven, no solo se ven.</span><span class="en">Experiences you live, not just watch.</span></p>
-      <p class="intro"><span class="es">Diseño y desarrollo experiencias de realidad virtual y realidad aumentada para empresas, instituciones educativas y marcas. Desde Quito, Ecuador.</span><span class="en">I design and build virtual reality and augmented reality experiences for companies, educational institutions and brands. Based in Quito, Ecuador.</span></p>
+      <p class="intro"><span class="es">Realidad virtual y aumentada para empresas y marcas. Desde Quito.</span><span class="en">Virtual and augmented reality for companies and brands. From Quito.</span></p>
       <div class="ctas">
         <a class="btn btn-accent" href="https://wa.me/593984698264?text=Hola%20%C3%8Dkiam%2C%20quiero%20conversar%20sobre%20una%20experiencia%20inmersiva" target="_blank" rel="noopener"><span class="es">Escríbeme por WhatsApp</span><span class="en">Message me on WhatsApp</span></a>
         <a class="btn btn-quiet" href="#trabajo"><span class="es">Ver proyectos</span><span class="en">See projects</span></a>
       </div>
-      <p class="creds"><span class="es"><strong>Docente universitario</strong> en UISEK y UDLA. Ponente en CICI 2025 y CLADEA 2026.</span><span class="en"><strong>University lecturer</strong> at UISEK and UDLA. Speaker at CICI 2025 and CLADEA 2026.</span></p>
     </div>
     <!-- ponytail: video placeholder for the Blender hero object; swap/overlay when the render exists -->
     <figure class="hero-media">
@@ -274,7 +269,7 @@ footer{padding:40px 0 56px;color:var(--muted);font-size:.88rem}
         <video muted loop playsinline preload="none" poster="media/web/ecuapak-expo.jpg"><source src="media/web/ecuapak-expo.mp4" type="video/mp4"></video>
         <button class="toggle" type="button"><svg class="i-play" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z"/></svg><svg class="i-pause" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5h3v11H3zM8 1.5h3v11H8z"/></svg><span class="sr"><span class="l-play"><span class="es">Reproducir video</span><span class="en">Play video</span></span><span class="l-pause"><span class="es">Pausar video</span><span class="en">Pause video</span></span></span></button>
       </div>
-      <figcaption class="glass"><span class="es">Público probando la experiencia de Ecuapak</span><span class="en">Visitors trying the Ecuapak experience</span></figcaption>
+      <figcaption class="glass"><span class="es">Público en Ecuapak</span><span class="en">Visitors at Ecuapak</span></figcaption>
     </figure>
   </div>
   <a class="cue" href="#trabajo"><span class="es">Desliza</span><span class="en">Scroll</span></a>
@@ -284,8 +279,7 @@ footer{padding:40px 0 56px;color:var(--muted);font-size:.88rem}
 <section class="section" id="trabajo" style="padding-top:clamp(48px,8vw,96px)">
   <div class="wrap">
     <div class="work-intro">
-      <h2><span class="es">Trabajo real, con clientes reales</span><span class="en">Real work for real clients</span></h2>
-      <p><span class="es">Todo lo que hago parte de lo mismo: crear mundos interactivos que se sienten. Sonido, 3D y código trabajando juntos, ya sea para una marca, una empresa o un aula.</span><span class="en">Everything I do starts from the same idea: building interactive worlds that feel real. Sound, 3D and code working together, whether for a brand, a company or a classroom.</span></p>
+      <h2><span class="es">Trabajo real</span><span class="en">Real work</span></h2>
     </div>
 
     <article class="chapter ch-ecuapak">
@@ -294,12 +288,12 @@ footer{padding:40px 0 56px;color:var(--muted);font-size:.88rem}
           <video muted loop playsinline preload="none" poster="media/web/ecuapak-mr.jpg"><source src="media/web/ecuapak-mr.mp4" type="video/mp4"></video>
           <button class="toggle" type="button"><svg class="i-play" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z"/></svg><svg class="i-pause" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5h3v11H3zM8 1.5h3v11H8z"/></svg><span class="sr"><span class="l-play"><span class="es">Reproducir video</span><span class="en">Play video</span></span><span class="l-pause"><span class="es">Pausar video</span><span class="en">Pause video</span></span></span></button>
         </div>
-        <figcaption><span class="es">Línea de empaque recreada en 3D para la experiencia de realidad mixta.</span><span class="en">Packaging line recreated in 3D for the mixed reality experience.</span></figcaption>
+        <figcaption><span class="es">Línea de empaque en 3D.</span><span class="en">Packaging line in 3D.</span></figcaption>
       </figure>
       <div class="panel glass">
-        <span class="kind"><span class="es">Realidad virtual y aumentada para la industria</span><span class="en">Virtual and augmented reality for industry</span></span>
+        <span class="kind"><span class="es">Industria</span><span class="en">Industry</span></span>
         <h3>Ecuapak</h3>
-        <p><span class="es">Experiencias de realidad virtual y aumentada para una empresa del sector industrial.</span><span class="en">Virtual and augmented reality experiences for an industrial-sector company.</span></p>
+        <p><span class="es">Realidad virtual y aumentada para una empresa industrial.</span><span class="en">Virtual and augmented reality for an industrial company.</span></p>
       </div>
     </article>
 
@@ -307,7 +301,7 @@ footer{padding:40px 0 56px;color:var(--muted);font-size:.88rem}
       <div class="panel glass">
         <span class="kind"><span class="es">Realidad virtual y cultura</span><span class="en">Virtual reality and culture</span></span>
         <h3>Andarele VR</h3>
-        <p><span class="es">Experiencia de realidad virtual sobre la cultura afroesmeraldeña: un juego de ritmo al estilo Guitar Hero en el que se toca la marimba, con seguimiento de manos y vibración en cada golpe.</span><span class="en">A virtual reality experience about Afro-Esmeraldeña culture: a Guitar Hero-style rhythm game where you play the marimba, with hand tracking and a vibration on every hit.</span></p>
+        <p><span class="es">Un juego de ritmo en realidad virtual para tocar la marimba con las manos.</span><span class="en">A virtual reality rhythm game: play the marimba with your hands.</span></p>
       </div>
       <figure class="media">
         <div class="clip wide">
@@ -318,7 +312,7 @@ footer{padding:40px 0 56px;color:var(--muted);font-size:.88rem}
           <video muted loop playsinline preload="none" poster="media/web/marimba.jpg"><source src="media/web/marimba.mp4" type="video/mp4"></video>
           <button class="toggle" type="button"><svg class="i-play" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z"/></svg><svg class="i-pause" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5h3v11H3zM8 1.5h3v11H8z"/></svg><span class="sr"><span class="l-play"><span class="es">Reproducir video</span><span class="en">Play video</span></span><span class="l-pause"><span class="es">Pausar video</span><span class="en">Pause video</span></span></span></button>
         </div>
-        <figcaption><span class="es">La marimba dentro del visor y una de las pruebas con público.</span><span class="en">The marimba inside the headset, and one of the playtests with visitors.</span></figcaption>
+        <figcaption><span class="es">Dentro del visor y probado con público.</span><span class="en">Inside the headset, and playtested with visitors.</span></figcaption>
       </figure>
     </article>
 
@@ -331,7 +325,7 @@ footer{padding:40px 0 56px;color:var(--muted);font-size:.88rem}
         <div class="panel glass">
           <span class="kind"><span class="es">Visualización arquitectónica 3D</span><span class="en">3D architectural visualization</span></span>
           <h3><span class="es">Recorrido arquitectónico</span><span class="en">Architectural walkthrough</span></h3>
-          <p style="margin-bottom:22px"><span class="es">Así se ve un espacio antes de construirlo.</span><span class="en">What a space looks like before it is built.</span></p>
+          <p style="margin-bottom:22px"><span class="es">Un espacio, antes de construirlo.</span><span class="en">A space, before it is built.</span></p>
           <button class="btn btn-quiet" id="fullVideo" type="button"><span class="es">Ver el recorrido completo</span><span class="en">Watch the full walkthrough</span></button>
         </div>
       </div>
@@ -341,18 +335,18 @@ footer{padding:40px 0 56px;color:var(--muted);font-size:.88rem}
       <div class="panel glass">
         <span class="kind"><span class="es">Realidad virtual y mixta</span><span class="en">Virtual and mixed reality</span></span>
         <h3>SIMED</h3>
-        <p><span class="es">Experiencia de realidad virtual y mixta con dos escenas comparativas, narración sincronizada e indicadores animados. Además, visualizaciones 3D de laboratorios de forma periódica desde 2023.</span><span class="en">Virtual and mixed reality experience with two comparative scenes, synchronized narration and animated KPIs. Plus recurring 3D visualizations of laboratories since 2023.</span></p>      </div>
+        <p><span class="es">Dos escenas comparativas en realidad virtual y mixta.</span><span class="en">Two comparative scenes in virtual and mixed reality.</span></p>      </div>
     </article>
 
     <h2 style="margin-top:clamp(120px,16vw,200px);font-size:clamp(2rem,4.6vw,3.6rem)"><span class="es">Más proyectos</span><span class="en">More projects</span></h2>
     <ul class="index">
-      <li><h3><span class="es">Experiencia móvil para un banco</span><span class="en">Mobile experience for a bank</span></h3><span class="disc"><span class="es">Capacitación en Roblox</span><span class="en">Training on Roblox</span></span><p><span class="es">Juego para móviles desarrollado con Skill On como parte de un proyecto de capacitación corporativa.</span><span class="en">Mobile game developed with Skill On as part of a corporate training project.</span></p></li>
-      <li><h3><span class="es">Animación para junta directiva</span><span class="en">Board of directors animation</span></h3><span class="disc"><span class="es">Animación 3D</span><span class="en">3D animation</span></span><p><span class="es">Video 3D para presentar a la junta directiva de Laboratorios LIFE la propuesta de remodelación de uno de sus espacios.</span><span class="en">3D video presenting a space remodeling proposal to the board of directors of Laboratorios LIFE.</span></p></li>
-      <li><h3>Cofradía del Vino</h3><span class="disc"><span class="es">App Android</span><span class="en">Android app</span></span><p><span class="es">Aplicación móvil publicada en Google Play en 2026.</span><span class="en">Mobile app published on Google Play in 2026.</span> <a href="https://play.google.com/store/apps/details?id=com.cofradiadelvino.cofradia_app" target="_blank" rel="noopener"><span class="es">Ver en Google Play</span><span class="en">View on Google Play</span></a></p></li>
-      <li><h3>Astralintu Space Technologies</h3><span class="disc"><span class="es">Datos y 3D</span><span class="en">Data and 3D</span></span><p><span class="es">Como pasante desarrollé una herramienta de visualización de telemetría de una estación meteorológica en tiempo real, y visualizaciones y animaciones 3D para eventos públicos e industriales.</span><span class="en">As an intern I built a real-time telemetry visualization tool for a weather station, plus 3D visualizations and animations for public and industry events.</span></p></li>
-      <li><h3><span class="es">Entrenamiento auditivo</span><span class="en">Ear training</span></h3><span class="disc"><span class="es">Juego educativo</span><span class="en">Educational game</span></span><p><span class="es">Trabajo final de mi Máster en Pedagogía Musical. Mi origen está en el cruce entre música y videojuegos.</span><span class="en">My Master's thesis in Music Pedagogy. My starting point is where music and video games meet.</span></p></li>
-      <li><h3><span class="es">Producción musical</span><span class="en">Music production</span></h3><span class="disc"><span class="es">Música para marcas</span><span class="en">Music for brands</span></span><p><span class="es">Música para KFC, APETITOL e Invictor, y diseño de audio interactivo para videojuegos y experiencias multimedia.</span><span class="en">Music for KFC, APETITOL and Invictor, plus interactive audio design for video games and multimedia experiences.</span></p></li>
-      <li><h3>Ultimate Film Orchestra</h3><span class="disc"><span class="es">Dirección musical</span><span class="en">Music direction</span></span><p><span class="es">Co-director de una orquesta de más de 20 músicos que interpreta música de cine, series, anime y videojuegos.</span><span class="en">Co-director of an orchestra of 20+ musicians performing music from film, series, anime and video games.</span></p></li>
+      <li><h3><span class="es">Experiencia móvil para un banco</span><span class="en">Mobile experience for a bank</span></h3><span class="disc"><span class="es">Capacitación en Roblox</span><span class="en">Training on Roblox</span></span><p><span class="es">Juego móvil hecho con Skill On.</span><span class="en">Mobile game built with Skill On.</span></p></li>
+      <li><h3><span class="es">Animación para junta directiva</span><span class="en">Board of directors animation</span></h3><span class="disc"><span class="es">Animación 3D</span><span class="en">3D animation</span></span><p><span class="es">Remodelación en 3D para Laboratorios LIFE.</span><span class="en">3D remodel proposal for Laboratorios LIFE.</span></p></li>
+      <li><h3>Cofradía del Vino</h3><span class="disc"><span class="es">App Android</span><span class="en">Android app</span></span><p><span class="es">Publicada en Google Play.</span><span class="en">Published on Google Play.</span> <a href="https://play.google.com/store/apps/details?id=com.cofradiadelvino.cofradia_app" target="_blank" rel="noopener"><span class="es">Ver en Google Play</span><span class="en">View on Google Play</span></a></p></li>
+      <li><h3>Astralintu Space Technologies</h3><span class="disc"><span class="es">Datos y 3D</span><span class="en">Data and 3D</span></span><p><span class="es">Datos en tiempo real y animaciones 3D.</span><span class="en">Real-time data and 3D animations.</span></p></li>
+      <li><h3><span class="es">Entrenamiento auditivo</span><span class="en">Ear training</span></h3><span class="disc"><span class="es">Juego educativo</span><span class="en">Educational game</span></span><p><span class="es">Mi tesis de máster: música y videojuegos.</span><span class="en">My master's thesis: music meets video games.</span></p></li>
+      <li><h3><span class="es">Producción musical</span><span class="en">Music production</span></h3><span class="disc"><span class="es">Música para marcas</span><span class="en">Music for brands</span></span><p><span class="es">Música para KFC, APETITOL e Invictor.</span><span class="en">Music for KFC, APETITOL and Invictor.</span></p></li>
+      <li><h3>Ultimate Film Orchestra</h3><span class="disc"><span class="es">Dirección musical</span><span class="en">Music direction</span></span><p><span class="es">Co-director de una orquesta de más de 20 músicos.</span><span class="en">Co-director of an orchestra of 20+ musicians.</span></p></li>
     </ul>
     <p class="muted" style="margin-top:28px"><span class="es">Más piezas 3D en</span><span class="en">More 3D work on</span> <a href="https://www.artstation.com/ikizurita" target="_blank" rel="noopener">ArtStation</a>.</p>
   </div>
@@ -362,14 +356,13 @@ footer{padding:40px 0 56px;color:var(--muted);font-size:.88rem}
 <section class="section" id="servicios">
   <div class="wrap split">
     <div class="svc-head"><div>
-      <h2><span class="es">Cuatro formas de llevar tu idea a otra realidad</span><span class="en">Four ways to take your idea to another reality</span></h2>
-      <p><span class="es">Trabajo sobre bases reutilizables que se adaptan a tu marca, para entregar más rápido sin empezar de cero.</span><span class="en">I build on reusable foundations adapted to your brand, so delivery is faster without starting from scratch.</span></p>
+      <h2><span class="es">Qué puedo hacer por ti</span><span class="en">What I can do for you</span></h2>
     </div></div>
     <ul class="svc-list">
-      <li><h3><span class="es">Realidad virtual</span><span class="en">Virtual reality</span></h3><p><span class="es">Mundos y juegos con tu marca que se recorren con un visor de realidad virtual, usando las propias manos. Ideales para ferias, lanzamientos y activaciones.</span><span class="en">Branded worlds and games people explore with a virtual reality headset, using their own hands. Ideal for trade shows, launches and activations.</span></p></li>
-      <li><h3><span class="es">Realidad mixta</span><span class="en">Mixed reality</span></h3><p><span class="es">Muestra tu producto superpuesto a la realidad: el modelo 3D, su información y video aparecen en el espacio real, frente al cliente.</span><span class="en">Show your product overlaid on the real world: its 3D model, information and video appear in the actual space, right in front of the customer.</span></p></li>
-      <li><h3><span class="es">Visualización 3D</span><span class="en">3D visualization</span></h3><p><span class="es">Recorridos arquitectónicos, espacios, maquinaria y procesos industriales en imagen, video o realidad virtual.</span><span class="en">Architectural walkthroughs, spaces, machinery and industrial processes as images, video or virtual reality.</span></p></li>
-      <li><h3><span class="es">Capacitación inmersiva</span><span class="en">Immersive training</span></h3><p><span class="es">Simulaciones para practicar procesos sin riesgo y sin usar equipos reales, con indicadores para medir el aprendizaje.</span><span class="en">Simulations to practice processes without risk or real equipment, with metrics to measure learning.</span></p></li>
+      <li><h3><span class="es">Realidad virtual</span><span class="en">Virtual reality</span></h3><p><span class="es">Mundos y juegos con tu marca, para ferias y lanzamientos.</span><span class="en">Branded worlds and games for trade shows and launches.</span></p></li>
+      <li><h3><span class="es">Realidad mixta</span><span class="en">Mixed reality</span></h3><p><span class="es">Tu producto en 3D, superpuesto al espacio real.</span><span class="en">Your product in 3D, overlaid on the real space.</span></p></li>
+      <li><h3><span class="es">Visualización 3D</span><span class="en">3D visualization</span></h3><p><span class="es">Espacios, maquinaria y procesos en imagen o video.</span><span class="en">Spaces, machinery and processes as images or video.</span></p></li>
+      <li><h3><span class="es">Capacitación inmersiva</span><span class="en">Immersive training</span></h3><p><span class="es">Practica sin riesgo y mide el aprendizaje.</span><span class="en">Practice without risk and measure learning.</span></p></li>
     </ul>
   </div>
 </section>
@@ -377,12 +370,12 @@ footer{padding:40px 0 56px;color:var(--muted);font-size:.88rem}
 <!-- PROCESO -->
 <section class="section" id="proceso" style="padding-top:0">
   <div class="wrap">
-    <h2><span class="es">De la idea a la experiencia, sin vueltas</span><span class="en">From idea to experience, no detours</span></h2>
+    <h2><span class="es">Cómo trabajamos</span><span class="en">How we work</span></h2>
     <ol class="steps">
-      <li><h3><span class="es">Conversamos</span><span class="en">We talk</span></h3><p><span class="es">Objetivo, público, lugar y fecha. Una conversación corta basta para empezar.</span><span class="en">Goal, audience, venue and date. A short conversation is enough to start.</span></p></li>
-      <li><h3><span class="es">Concepto y propuesta</span><span class="en">Concept and proposal</span></h3><p><span class="es">Te presento la idea, el alcance y el precio antes de producir nada.</span><span class="en">I present the idea, scope and price before producing anything.</span></p></li>
-      <li><h3><span class="es">Desarrollo</span><span class="en">Development</span></h3><p><span class="es">Construyo sobre bases reutilizables adaptadas a tu marca. Ves avances en el camino.</span><span class="en">I build on reusable foundations adapted to your brand. You see progress along the way.</span></p></li>
-      <li><h3><span class="es">Prueba y entrega</span><span class="en">Testing and delivery</span></h3><p><span class="es">Probamos con personas reales y entrego la experiencia lista para usar.</span><span class="en">We test with real people and I deliver the experience ready to use.</span></p></li>
+      <li><h3><span class="es">Conversamos</span><span class="en">We talk</span></h3><p><span class="es">Objetivo, público y fecha.</span><span class="en">Goal, audience and date.</span></p></li>
+      <li><h3><span class="es">Concepto y propuesta</span><span class="en">Concept and proposal</span></h3><p><span class="es">Idea, alcance y precio, antes de producir.</span><span class="en">Idea, scope and price, before production.</span></p></li>
+      <li><h3><span class="es">Desarrollo</span><span class="en">Development</span></h3><p><span class="es">Ves avances en el camino.</span><span class="en">You see progress along the way.</span></p></li>
+      <li><h3><span class="es">Prueba y entrega</span><span class="en">Testing and delivery</span></h3><p><span class="es">Probamos con personas y te la entrego lista.</span><span class="en">We test with real people and deliver it ready.</span></p></li>
     </ol>
   </div>
 </section>
@@ -392,21 +385,19 @@ footer{padding:40px 0 56px;color:var(--muted);font-size:.88rem}
   <div class="wrap split">
     <div class="about-text">
       <h2><span class="es">Quién está detrás</span><span class="en">Who is behind this</span></h2>
-      <p><span class="es">Desarrollador de videojuegos y artista 3D, docente universitario e investigador. Esa mezcla de producción y enseñanza me ayuda a diseñar experiencias que la gente entiende desde el primer minuto.</span><span class="en">Game developer and 3D artist, university lecturer and researcher. That mix of production and teaching helps me design experiences people understand from the first minute.</span></p>
+      <p><span class="es">Desarrollador de videojuegos, artista 3D y docente universitario.</span><span class="en">Game developer, 3D artist and university lecturer.</span></p>
     </div>
     <dl class="about-facts">
       <dt><span class="es">Docencia</span><span class="en">Teaching</span></dt>
-      <dd><span class="es">UISEK: Desarrollo de Entornos Virtuales, Usabilidad de Software, modelado y animación 3D. UDLA: producción y tecnología musical.</span><span class="en">UISEK: Virtual Environments Development, Software Usability, 3D modeling and animation. UDLA: music production and technology.</span></dd>
+      <dd><span class="es">UISEK y UDLA</span><span class="en">UISEK and UDLA</span></dd>
       <dt><span class="es">Investigación</span><span class="en">Research</span></dt>
-      <dd><span class="es">Autor principal de una publicación sobre IA y gamificación en capacitación corporativa. Ponente en CICI 2025 (Colombia) y CLADEA 2026 (Uruguay).</span><span class="en">Lead author of a paper on AI and gamification in corporate training. Speaker at CICI 2025 (Colombia) and CLADEA 2026 (Uruguay).</span></dd>
+      <dd><span class="es">Ponente en CICI 2025 y CLADEA 2026</span><span class="en">Speaker at CICI 2025 and CLADEA 2026</span></dd>
       <dt><span class="es">Herramientas</span><span class="en">Tools</span></dt>
       <dd>Unity, Unreal Engine 5, Blender, Twinmotion</dd>
       <dt><span class="es">Formación</span><span class="en">Education</span></dt>
-      <dd><span class="es">Ingeniería en Software (UISEK, en curso), Máster en Pedagogía Musical (UNIR, España), Licenciatura en Música (UDLA), Diplomado en Desarrollo de Videojuegos (UDLA, 2020), mejor egresado.</span><span class="en">Software Engineering (UISEK, in progress), Master's in Music Pedagogy (UNIR, Spain), Bachelor's in Music (UDLA), Video Game Development Diploma (UDLA, 2020), top graduate.</span></dd>
-      <dt><span class="es">Experiencia internacional</span><span class="en">International</span></dt>
-      <dd>UNISC (Brasil, 2025), EuroBusiness School (Panamá, 2024)</dd>
+      <dd><span class="es">Ingeniería en Software y Máster en Pedagogía Musical</span><span class="en">Software Engineering and Master's in Music Pedagogy</span></dd>
       <dt><span class="es">Idiomas</span><span class="en">Languages</span></dt>
-      <dd><span class="es">Español nativo, inglés C1, portugués y japonés básicos</span><span class="en">Native Spanish, English C1, basic Portuguese and Japanese</span></dd>
+      <dd><span class="es">Español, inglés C1</span><span class="en">Spanish, English C1</span></dd>
     </dl>
   </div>
 </section>
@@ -416,7 +407,7 @@ footer{padding:40px 0 56px;color:var(--muted);font-size:.88rem}
   <div class="wrap">
     <div class="contact glass">
       <h2><span class="es">¿Tienes una idea para una experiencia?</span><span class="en">Have an idea for an experience?</span></h2>
-      <p><span class="es">Cuéntame qué quieres lograr y te respondo con una propuesta clara.</span><span class="en">Tell me what you want to achieve and I will reply with a clear proposal.</span></p>
+      <p><span class="es">Cuéntame y te respondo con una propuesta.</span><span class="en">Tell me and I will reply with a proposal.</span></p>
       <div class="ctas">
         <a class="btn btn-accent" href="https://wa.me/593984698264?text=Hola%20%C3%8Dkiam%2C%20quiero%20conversar%20sobre%20una%20experiencia%20inmersiva" target="_blank" rel="noopener"><span class="es">Escríbeme por WhatsApp</span><span class="en">Message me on WhatsApp</span></a>
         <a class="btn btn-quiet" href="mailto:ikiam.zuril@gmail.com?subject=Experiencia%20inmersiva">ikiam.zuril@gmail.com</a>
